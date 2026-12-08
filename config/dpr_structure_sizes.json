@@ -1,0 +1,76 @@
+{
+ "_comment": "Structure sizes read from EWDFC_Combined_Bridge_List_as_per_DPR.md (main + extension corridors). length_m = total length of the structure along the line: n x L for girders and slabs, n x clear width for boxes. ROB is counted as RUB, as requested. Used to choose defaults (see docs/data_sources/dpr_structure_sizes.md); not read by the engine.",
+ "source_rows": 4409,
+ "classes": {
+  "important_bridge": {
+   "n": 20,
+   "mean": 424.8,
+   "median": 365.8,
+   "p90": 610.0,
+   "max": 800.0
+  },
+  "major_box_superpassage": {
+   "n": 26,
+   "mean": 14.5,
+   "median": 15.1,
+   "p90": 15.1,
+   "max": 15.1
+  },
+  "major_girder_bridge": {
+   "n": 544,
+   "mean": 54.2,
+   "median": 36.6,
+   "p90": 100.7,
+   "max": 292.8
+  },
+  "minor_box_culvert": {
+   "n": 2146,
+   "mean": 4.3,
+   "median": 3.0,
+   "p90": 10.0,
+   "max": 12.0
+  },
+  "minor_girder": {
+   "n": 4,
+   "mean": 189.9,
+   "median": 9.2,
+   "p90": 9.2,
+   "max": 732.0
+  },
+  "rail_flyover_girder": {
+   "n": 3,
+   "mean": 31.5,
+   "median": 30.5,
+   "p90": 30.5,
+   "max": 45.7
+  },
+  "rail_over_rail_box": {
+   "n": 2,
+   "mean": 14.1,
+   "median": 14.1,
+   "p90": 14.1,
+   "max": 14.1
+  },
+  "rail_over_rail_girder": {
+   "n": 26,
+   "mean": 40.5,
+   "median": 45.7,
+   "p90": 61.0,
+   "max": 76.2
+  },
+  "rub_box": {
+   "n": 1330,
+   "mean": 4.6,
+   "median": 4.0,
+   "p90": 6.0,
+   "max": 12.0
+  },
+  "rub_or_rob_girder_(ROB counted as RUB)": {
+   "n": 306,
+   "mean": 30.9,
+   "median": 24.2,
+   "p90": 48.0,
+   "max": 122.0
+  }
+ }
+}

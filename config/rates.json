@@ -1,0 +1,24 @@
+{
+  "_comment": "Unit costs in INR Crore, from 'Unit Costs (DFC)'. Edit here to run a sensitivity test; no code change needed.",
+  "earth_per_km": 3.5,
+  "drains_per_km": 1.5,
+  "tunnel_per_km": 250.0,
+  "pway_per_km": 3.2,
+  "major_bridge_per_m": 0.2,
+  "minor_bridge_per_m": 0.26,
+  "viaduct_per_m": 0.15,
+  "rob_each": 36.0,
+  "rub_each": 5.0,
+  "ht_crossing_each": {
+    "_comment": "keys = kV. 66 kV (3.50) > 110 kV (2.00) in source: probable typo, UNCONFIRMED. 11 and 33 kV are the 'LT crossing tracks' rates (0.09, 0.19).",
+    "66": 3.5,
+    "110": 2.0,
+    "132": 3.0,
+    "220": 5.0,
+    "400": 13.0,
+    "765": 22.0,
+    "800": 36.0,
+    "11": 0.09,
+    "33": 0.19
+  }
+}

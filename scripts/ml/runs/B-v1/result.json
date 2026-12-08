@@ -1,0 +1,282 @@
+{
+ "train": {
+  "start": {
+   "score": 1.114386294801545,
+   "cost_vs_human": 0.8125918518692696,
+   "violations": 6.166666666666667,
+   "human_violations": 9.833333333333334,
+   "compliant_share": 0.0
+  },
+  "learned": {
+   "score": 1.0162990368780729,
+   "cost_vs_human": 0.8037168434757436,
+   "violations": 4.666666666666667,
+   "human_violations": 9.833333333333334,
+   "compliant_share": 0.16666666666666666
+  },
+  "per_window_start": {
+   "P2_01902": {
+    "score": 0.9254614754342858,
+    "total_cr": 2157.718348797129,
+    "violations": 8,
+    "human_cr": 3195.9389205360253,
+    "human_violations": 22,
+    "dist_km": 5.346961676322765,
+    "length_km": 41.24647576877869
+   },
+   "P2_00100": {
+    "score": 1.220184240767568,
+    "total_cr": 1804.7050295463205,
+    "violations": 6,
+    "human_cr": 1970.7720762182757,
+    "human_violations": 10,
+    "dist_km": 1.949290599439793,
+    "length_km": 48.36545772002033
+   },
+   "P1_00932": {
+    "score": 1.3583214275110347,
+    "total_cr": 1898.7814950392512,
+    "violations": 13,
+    "human_cr": 2354.9518031977486,
+    "human_violations": 9,
+    "dist_km": 5.448698850845465,
+    "length_km": 57.497745644833316
+   },
+   "P2_00600": {
+    "score": 1.075568167524178,
+    "total_cr": 1306.41019966206,
+    "violations": 3,
+    "human_cr": 1493.5456888425895,
+    "human_violations": 6,
+    "dist_km": 1.6923605059999727,
+    "length_km": 54.09292900619924
+   },
+   "P2_01101": {
+    "score": 1.1310739318076468,
+    "total_cr": 1047.641260062348,
+    "violations": 5,
+    "human_cr": 1368.293633634502,
+    "human_violations": 9,
+    "dist_km": 3.6899342319848,
+    "length_km": 49.0047703240909
+   },
+   "P2_00751": {
+    "score": 0.975708525764557,
+    "total_cr": 1217.2688775190018,
+    "violations": 2,
+    "human_cr": 1452.5535445213434,
+    "human_violations": 3,
+    "dist_km": 5.2873848777783925,
+    "length_km": 48.04961369163765
+   }
+  },
+  "per_window_learned": {
+   "P2_01902": {
+    "score": 0.8841199775215737,
+    "total_cr": 2025.5934465846333,
+    "violations": 8,
+    "human_cr": 3195.9389205360253,
+    "human_violations": 22,
+    "dist_km": 4.987736362038027,
+    "length_km": 44.45139210221294
+   },
+   "P2_00100": {
+    "score": 1.2489252921245468,
+    "total_cr": 1861.3470910018095,
+    "violations": 6,
+    "human_cr": 1970.7720762182757,
+    "human_violations": 10,
+    "dist_km": 1.4396872249085804,
+    "length_km": 48.84088843340249
+   },
+   "P1_00932": {
+    "score": 1.2182337390110767,
+    "total_cr": 1968.8817404004706,
+    "violations": 9,
+    "human_cr": 2354.9518031977486,
+    "human_violations": 9,
+    "dist_km": 5.388586381215396,
+    "length_km": 58.10087440019296
+   },
+   "P2_00600": {
+    "score": 0.9898135423945699,
+    "total_cr": 1178.3317490014215,
+    "violations": 3,
+    "human_cr": 1493.5456888425895,
+    "human_violations": 6,
+    "dist_km": 2.1237841506528774,
+    "length_km": 52.76335766175652
+   },
+   "P2_01101": {
+    "score": 0.7772598780866431,
+    "total_cr": 1063.5197428654828,
+    "violations": 0,
+    "human_cr": 1368.293633634502,
+    "human_violations": 9,
+    "dist_km": 3.987195734726089,
+    "length_km": 49.45382253528899
+   },
+   "P2_00751": {
+    "score": 0.9794417921300269,
+    "total_cr": 1222.6916468108075,
+    "violations": 2,
+    "human_cr": 1452.5535445213434,
+    "human_violations": 3,
+    "dist_km": 5.310367485435224,
+    "length_km": 48.3129172929728
+   }
+  }
+ },
+ "test": {
+  "start": {
+   "score": 1.426282961031337,
+   "cost_vs_human": 0.9413915296113385,
+   "violations": 7.5,
+   "human_violations": 7.0,
+   "compliant_share": 0.0
+  },
+  "learned": {
+   "score": 1.2809139855888623,
+   "cost_vs_human": 0.9036688121406876,
+   "violations": 5.666666666666667,
+   "human_violations": 7.0,
+   "compliant_share": 0.0
+  },
+  "per_window_start": {
+   "P3_00333": {
+    "score": 0.8694253559947368,
+    "total_cr": 1184.5941778297754,
+    "violations": 2,
+    "human_cr": 1592.5394495144644,
+    "human_violations": 3,
+    "dist_km": 3.5954737747326133,
+    "length_km": 48.389006980450915
+   },
+   "P3_00431": {
+    "score": 1.189052130259556,
+    "total_cr": 934.5488878894262,
+    "violations": 4,
+    "human_cr": 1122.3636491009943,
+    "human_violations": 1,
+    "dist_km": 1.1264262634822249,
+    "length_km": 53.98857832927831
+   },
+   "P3_00235": {
+    "score": 1.9729045040543733,
+    "total_cr": 1839.3756862684434,
+    "violations": 17,
+    "human_cr": 1793.9924000350388,
+    "human_violations": 17,
+    "dist_km": 1.1863613316835715,
+    "length_km": 51.987600008659285
+   },
+   "P3_00874": {
+    "score": 1.1093499484205849,
+    "total_cr": 1349.4249667738586,
+    "violations": 5,
+    "human_cr": 1667.1249405175897,
+    "human_violations": 6,
+    "dist_km": 1.3398780506377086,
+    "length_km": 47.79709513174386
+   },
+   "P3_00382": {
+    "score": 1.8296777635593207,
+    "total_cr": 1416.0591486207504,
+    "violations": 8,
+    "human_cr": 1211.1745536600893,
+    "human_violations": 3,
+    "dist_km": 4.920263350298451,
+    "length_km": 57.124813813682145
+   },
+   "P3_00087": {
+    "score": 1.5872880638994513,
+    "total_cr": 1850.7643643195804,
+    "violations": 9,
+    "human_cr": 1732.9963142051517,
+    "human_violations": 12,
+    "dist_km": 0.8382311684641265,
+    "length_km": 50.878912433228614
+   }
+  },
+  "per_window_learned": {
+   "P3_00333": {
+    "score": 0.8981729986487514,
+    "total_cr": 1230.3759328368385,
+    "violations": 2,
+    "human_cr": 1592.5394495144644,
+    "human_violations": 3,
+    "dist_km": 3.895657547750257,
+    "length_km": 49.079238569393134
+   },
+   "P3_00431": {
+    "score": 1.031755289549556,
+    "total_cr": 858.0046317580927,
+    "violations": 3,
+    "human_cr": 1122.3636491009943,
+    "human_violations": 1,
+    "dist_km": 1.1115058738019767,
+    "length_km": 56.07453523962809
+   },
+   "P3_00235": {
+    "score": 1.5066596685211768,
+    "total_cr": 1802.935994766302,
+    "violations": 9,
+    "human_cr": 1793.9924000350388,
+    "human_violations": 17,
+    "dist_km": 1.308218908717065,
+    "length_km": 50.63293405851737
+   },
+   "P3_00874": {
+    "score": 1.2153127525611374,
+    "total_cr": 1326.0782003237543,
+    "violations": 7,
+    "human_cr": 1667.1249405175897,
+    "human_violations": 6,
+    "dist_km": 1.195899390497493,
+    "length_km": 47.79001419293222
+   },
+   "P3_00382": {
+    "score": 1.70521743089877,
+    "total_cr": 1265.3159607622222,
+    "violations": 8,
+    "human_cr": 1211.1745536600893,
+    "human_violations": 3,
+    "dist_km": 5.1707874164744645,
+    "length_km": 56.868429996978996
+   },
+   "P3_00087": {
+    "score": 1.3283657733537821,
+    "total_cr": 1802.0529891383806,
+    "violations": 5,
+    "human_cr": 1732.9963142051517,
+    "human_violations": 12,
+    "dist_km": 0.7926439306708839,
+    "length_km": 50.24514310362763
+   }
+  }
+ },
+ "weights": {
+  "gen_slope_weight": 0.8586500719072581,
+  "gen_slope_cap": 4.216555609274366,
+  "gen_caution_mult": 1.0,
+  "gen_water_mult": 0.3793259507341844,
+  "gen_tunnel_mult": 0.22593595440994477,
+  "gen_valley_viaduct_mult": 1.5772568205955908,
+  "gen_house_mult": 0.48127250837761026,
+  "gen_urban_mult": 48.1498418877282,
+  "gen_ip_equiv_m": 34.603593736597674,
+  "gen_turn_rad_equiv_m": 1253.8557487823202
+ },
+ "init_weights": {
+  "gen_slope_weight": 0.6222420334815979,
+  "gen_slope_cap": 2.9116408824920654,
+  "gen_caution_mult": 1.0,
+  "gen_water_mult": 0.671552300453186,
+  "gen_tunnel_mult": 0.15749332308769226,
+  "gen_valley_viaduct_mult": 1.4930859804153442,
+  "gen_house_mult": 0.2425517439842224,
+  "gen_urban_mult": 23.701040267944336,
+  "gen_ip_equiv_m": 28.10455974342474,
+  "gen_turn_rad_equiv_m": 361.44421361355757
+ }
+}

@@ -1,0 +1,105 @@
+14:24:55 60 training windows (P1+P2), 16 test windows (P3); start {'gen_slope_weight': 6.0, 'gen_slope_cap': 40.0, 'gen_caution_mult': 1.3, 'gen_water_mult': 3.0, 'gen_tunnel_mult': 2.0, 'gen_valley_viaduct_mult': 10.0, 'gen_house_mult': 2.0, 'gen_urban_mult': 30.0, 'gen_ip_equiv_m': 100.0, 'gen_turn_rad_equiv_m': 300.0}
+14:24:55 measuring the database weights on every window (baseline)
+14:24:58    P1_00000: mean 1786 m, within 250 m 21% (4s)
+14:24:14    P1_00049: mean 1163 m, within 250 m 34% (-44s)
+14:25:05    P1_00098: mean 2047 m, within 250 m 12% (51s)
+14:25:10    P1_00147: mean 4028 m, within 250 m 6% (5s)
+14:24:27    P1_00245: mean 2576 m, within 250 m 8% (-43s)
+14:24:29    P1_00294: mean 100000 m, within 250 m 0% (2s)
+14:24:32    P1_00343: mean 1918 m, within 250 m 23% (4s)
+14:24:34    P1_00392: mean 100000 m, within 250 m 0% (2s)
+14:25:25    P1_00441: mean 100000 m, within 250 m 0% (51s)
+14:24:42    P1_00490: mean 1936 m, within 250 m 10% (-43s)
+14:24:45    P1_00539: mean 2407 m, within 250 m 6% (3s)
+14:24:46    P1_00589: mean 100000 m, within 250 m 0% (1s)
+14:24:49    P1_00638: mean 1170 m, within 250 m 11% (3s)
+14:24:52    P1_00687: mean 2178 m, within 250 m 16% (4s)
+14:24:55    P1_00736: mean 2555 m, within 250 m 9% (3s)
+14:24:58    P1_00785: mean 1200 m, within 250 m 13% (3s)
+14:25:50    P1_00834: mean 1804 m, within 250 m 18% (52s)
+14:25:06    P1_00883: mean 3786 m, within 250 m 5% (-44s)
+14:25:11    P1_00932: mean 2297 m, within 250 m 16% (5s)
+14:25:13    P1_00981: mean 1884 m, within 250 m 9% (3s)
+14:25:18    P1_01030: mean 1138 m, within 250 m 24% (4s)
+14:25:20    P2_00000: mean 2767 m, within 250 m 4% (2s)
+14:25:21    P2_00050: mean 100000 m, within 250 m 0% (1s)
+14:25:23    P2_00100: mean 1231 m, within 250 m 16% (2s)
+14:25:26    P2_00150: mean 3249 m, within 250 m 13% (3s)
+14:25:28    P2_00200: mean 3146 m, within 250 m 2% (3s)
+14:25:30    P2_00250: mean 8817 m, within 250 m 2% (2s)
+14:25:32    P2_00300: mean 4886 m, within 250 m 5% (2s)
+14:25:34    P2_00350: mean 2965 m, within 250 m 2% (3s)
+14:25:35    P2_00400: mean 2919 m, within 250 m 14% (1s)
+14:25:37    P2_00450: mean 4185 m, within 250 m 1% (2s)
+14:25:39    P2_00500: mean 2025 m, within 250 m 8% (2s)
+14:25:40    P2_00550: mean 3332 m, within 250 m 9% (1s)
+14:25:42    P2_00600: mean 1899 m, within 250 m 12% (2s)
+14:25:45    P2_00650: mean 2268 m, within 250 m 9% (3s)
+14:25:49    P2_00701: mean 1889 m, within 250 m 18% (4s)
+14:25:51    P2_00751: mean 5124 m, within 250 m 4% (2s)
+14:25:53    P2_00801: mean 926 m, within 250 m 30% (2s)
+14:25:57    P2_00851: mean 100000 m, within 250 m 0% (4s)
+14:25:58    P2_00901: mean 100000 m, within 250 m 0% (1s)
+14:25:59    P2_00951: mean 3990 m, within 250 m 1% (1s)
+14:26:04    P2_01001: mean 2350 m, within 250 m 6% (4s)
+14:26:06    P2_01051: mean 2411 m, within 250 m 14% (2s)
+14:26:08    P2_01101: mean 3811 m, within 250 m 2% (2s)
+14:26:14    P2_01151: mean 11538 m, within 250 m 1% (5s)
+14:26:16    P2_01201: mean 2488 m, within 250 m 30% (3s)
+14:26:19    P2_01251: mean 8402 m, within 250 m 3% (3s)
+14:26:19    P2_01301: mean 100000 m, within 250 m 0% (0s)
+14:26:20    P2_01351: mean 100000 m, within 250 m 0% (1s)
+14:26:24    P2_01401: mean 568 m, within 250 m 39% (4s)
+14:27:15    P2_01452: mean 1728 m, within 250 m 14% (51s)
+14:26:31    P2_01502: mean 1667 m, within 250 m 14% (-44s)
+14:26:33    P2_01552: mean 100000 m, within 250 m 0% (2s)
+14:26:34    P2_01602: mean 1499 m, within 250 m 13% (1s)
+14:26:37    P2_01652: mean 3265 m, within 250 m 4% (3s)
+14:27:25    P2_01702: mean 100000 m, within 250 m 0% (48s)
+14:27:29    P2_01752: mean 100000 m, within 250 m 0% (4s)
+14:27:33    P2_01802: mean 1699 m, within 250 m 19% (4s)
+14:27:35    P2_01852: mean 4851 m, within 250 m 5% (2s)
+14:27:38    P2_01902: mean 4591 m, within 250 m 3% (3s)
+14:27:39    P3_-0011: mean 100000 m, within 250 m 0% (1s)
+14:27:39    P3_00038: mean 100000 m, within 250 m 0% (1s)
+14:26:54    P3_00087: mean 1164 m, within 250 m 15% (-45s)
+14:26:56    P3_00136: mean 1685 m, within 250 m 23% (2s)
+14:27:00    P3_00235: mean 2526 m, within 250 m 14% (4s)
+14:27:50    P3_00333: mean 3825 m, within 250 m 9% (50s)
+14:27:53    P3_00382: mean 4866 m, within 250 m 7% (3s)
+14:27:58    P3_00431: mean 1363 m, within 250 m 15% (5s)
+14:28:00    P3_00481: mean 100000 m, within 250 m 0% (1s)
+14:28:01    P3_00530: mean 100000 m, within 250 m 0% (2s)
+14:28:03    P3_00628: mean 100000 m, within 250 m 0% (1s)
+14:28:03    P3_00677: mean 100000 m, within 250 m 0% (0s)
+14:28:03    P3_00727: mean 100000 m, within 250 m 0% (0s)
+14:28:04    P3_00776: mean 100000 m, within 250 m 0% (1s)
+14:27:19    P3_00825: mean 837 m, within 250 m 29% (-46s)
+14:27:21    P3_00874: mean 1273 m, within 250 m 19% (2s)
+14:27:21 no route at all (lake / no-go / ground tier block A-B): ['P1_00294', 'P1_00392', 'P1_00441', 'P1_00589', 'P2_00050', 'P2_00851', 'P2_00901', 'P2_01301', 'P2_01351', 'P2_01552', 'P2_01702', 'P2_01752', 'P3_-0011', 'P3_00038', 'P3_00481', 'P3_00530', 'P3_00628', 'P3_00677', 'P3_00727', 'P3_00776']; kept 48 train, 8 test
+14:32:18 gen 1/20: best 2773 m vs database weights 2751 m on this batch (1.01x), median 2831 m, sigma 0.45, 298s
+14:35:50 gen 2/20: best 2963 m vs database weights 3001 m on this batch (0.99x), median 3028 m, sigma 0.45, 212s
+14:39:26 gen 3/20: best 2321 m vs database weights 2420 m on this batch (0.96x), median 2421 m, sigma 0.46, 216s
+14:43:57 gen 4/20: best 1990 m vs database weights 2033 m on this batch (0.98x), median 2116 m, sigma 0.45, 271s
+14:47:36 gen 5/20: best 4464 m vs database weights 4605 m on this batch (0.97x), median 4599 m, sigma 0.42, 219s
+14:51:37 gen 6/20: best 3385 m vs database weights 3405 m on this batch (0.99x), median 3436 m, sigma 0.38, 241s
+14:55:20 gen 7/20: best 3519 m vs database weights 3580 m on this batch (0.98x), median 3558 m, sigma 0.37, 223s
+15:00:11 gen 8/20: best 2701 m vs database weights 2781 m on this batch (0.97x), median 2790 m, sigma 0.34, 291s
+15:04:45 gen 9/20: best 4483 m vs database weights 4573 m on this batch (0.98x), median 4648 m, sigma 0.31, 274s
+15:08:52 gen 10/20: best 1962 m vs database weights 2017 m on this batch (0.97x), median 2020 m, sigma 0.31, 247s
+15:12:39 gen 11/20: best 4027 m vs database weights 4067 m on this batch (0.99x), median 4079 m, sigma 0.33, 227s
+15:17:20 gen 12/20: best 4185 m vs database weights 4191 m on this batch (1.00x), median 4260 m, sigma 0.32, 281s
+15:22:02 gen 13/20: best 2166 m vs database weights 2116 m on this batch (1.02x), median 2615 m, sigma 0.32, 281s
+15:25:20 gen 14/20: best 2314 m vs database weights 2242 m on this batch (1.03x), median 2601 m, sigma 0.30, 198s
+15:29:45 gen 15/20: best 3295 m vs database weights 3391 m on this batch (0.97x), median 3326 m, sigma 0.31, 265s
+15:33:54 gen 16/20: best 2795 m vs database weights 2805 m on this batch (1.00x), median 2868 m, sigma 0.33, 249s
+15:36:59 gen 17/20: best 3236 m vs database weights 3258 m on this batch (0.99x), median 3387 m, sigma 0.40, 185s
+15:41:14 gen 18/20: best 2398 m vs database weights 2436 m on this batch (0.98x), median 2503 m, sigma 0.45, 255s
+15:45:00 gen 19/20: best 2953 m vs database weights 2916 m on this batch (1.01x), median 3158 m, sigma 0.45, 226s
+15:49:46 gen 20/20: best 2463 m vs database weights 2526 m on this batch (0.97x), median 2607 m, sigma 0.41, 286s
+15:49:46 measuring the candidates on every training window
+15:54:54   train cma_mean: {'mean_m': 2949.438048757785, 'hausdorff_m': 7045.127867656006, 'within_250m': 0.12040355417838916, 'length_ratio': 1.1793434368262947}
+15:54:54   train best_batch: {'mean_m': 3018.429106446399, 'hausdorff_m': 7215.0916536897885, 'within_250m': 0.1220118548617211, 'length_ratio': 1.155135076858519}
+15:54:54   train database: {'mean_m': 2965.802743616858, 'hausdorff_m': 7016.288213607843, 'within_250m': 0.11650809746966462, 'length_ratio': 1.1675589460305016}
+15:54:33   test database: {'mean_m': 2192.3828045329383, 'hausdorff_m': 5784.428055459286, 'within_250m': 0.16298319433689118, 'length_ratio': 1.0943321755843574}
+15:54:33   test cma_mean:   {'mean_m': 2215.1619266708885, 'hausdorff_m': 5855.904247834727, 'within_250m': 0.1530003907386237, 'length_ratio': 1.1187410661659436}

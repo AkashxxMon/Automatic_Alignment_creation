@@ -1,0 +1,26 @@
+16:19:59 60 train, 16 test windows
+16:20:03 step 500/4000: train mse 0.9412 (3s)
+16:20:05 step 1000/4000: train mse 0.8230 (6s)
+16:19:20 step 1500/4000: train mse 0.9471 (-39s)
+16:20:11 step 2000/4000: train mse 0.5729 (11s)
+16:19:26 step 2500/4000: train mse 0.4172 (-34s)
+16:19:29 step 3000/4000: train mse 0.4501 (-31s)
+16:19:32 step 3500/4000: train mse 0.3134 (-28s)
+16:19:34 step 4000/4000: train mse 0.3106 (-25s)
+16:19:35   P3_-0011: RMSE model 8.46 m, model+DP 6.02 m, DP 5.76 m, smoothed ground 11.98 m
+16:19:37   P3_00038: RMSE model 30.77 m, model+DP 14.55 m, DP 14.68 m, smoothed ground 26.74 m
+16:19:38   P3_00087: RMSE model 26.62 m, model+DP 26.46 m, DP 23.79 m, smoothed ground 24.15 m
+16:19:39   P3_00136: RMSE model 23.04 m, model+DP 13.32 m, DP 22.14 m, smoothed ground 15.36 m
+16:19:40   P3_00235: RMSE model 9.50 m, model+DP 8.13 m, DP 5.33 m, smoothed ground 9.48 m
+16:19:40   P3_00333: RMSE model 4.47 m, model+DP 4.36 m, DP 6.68 m, smoothed ground 6.53 m
+16:19:41   P3_00382: RMSE model 4.61 m, model+DP 4.30 m, DP 6.82 m, smoothed ground 6.43 m
+16:19:41   P3_00431: RMSE model 2.93 m, model+DP 2.53 m, DP 4.90 m, smoothed ground 4.32 m
+16:19:42   P3_00481: RMSE model 4.86 m, model+DP 4.46 m, DP 3.36 m, smoothed ground 5.20 m
+16:19:43   P3_00530: RMSE model 5.21 m, model+DP 4.17 m, DP 6.38 m, smoothed ground 7.61 m
+16:19:43   P3_00628: RMSE model 4.88 m, model+DP 4.18 m, DP 3.90 m, smoothed ground 3.87 m
+16:19:44   P3_00677: RMSE model 4.16 m, model+DP 3.50 m, DP 5.29 m, smoothed ground 5.34 m
+16:19:45   P3_00727: RMSE model 6.79 m, model+DP 6.54 m, DP 4.21 m, smoothed ground 5.16 m
+16:19:46   P3_00776: RMSE model 4.96 m, model+DP 4.24 m, DP 4.54 m, smoothed ground 4.93 m
+16:19:46   P3_00825: RMSE model 4.76 m, model+DP 3.98 m, DP 3.67 m, smoothed ground 4.62 m
+16:19:47   P3_00874: RMSE model 2.61 m, model+DP 2.02 m, DP 4.59 m, smoothed ground 4.64 m
+16:19:47 test mean: {'rmse_model_m': 9.288509795693573, 'rmse_model_then_dp_m': 7.048534354201568, 'rmse_dp_m': 7.878807500606919, 'rmse_smooth_m': 9.148412811647658, 'mean_height_human_m': 8.646214419230128, 'mean_height_model_m': 6.850590659889176, 'mean_height_dp_m': 4.429075001423401, 'steep_share_human': 0.0, 'steep_share_model': 0.43544983613356125, 'steep_share_model_then_dp': 0.0, 'steep_share_dp': 0.0}
